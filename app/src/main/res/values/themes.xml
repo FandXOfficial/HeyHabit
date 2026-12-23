@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.HeyHabit" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">#706F79</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

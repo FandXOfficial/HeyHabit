@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="2464"
+    android:viewportHeight="2464">
+    <group android:translateX="576" android:translateY="619">
+        <!-- Leave a wider gap between cards when the launcher replaces all colors. -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M371,329 L149,426 Q85,455 114,523 L310,930 Q335,979 389,963 Q371,935 371,900 Z
+                M941,329 L1163,426 Q1227,455 1198,523 L1002,930 Q977,979 923,963 Q941,935 941,900 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M490,251 H822 A75,75 0,0 1,897 326 V900 A75,75 0,0 1,822 975
+                H490 A75,75 0,0 1,415 900 V326 A75,75 0,0 1,490 251 Z
+                M487,649 C446,608 508,546 549,587 L612,652 L774,486 C815,445 878,507 837,549
+                L643,746 C626,763 598,763 581,746 Z" />
+    </group>
+</vector>

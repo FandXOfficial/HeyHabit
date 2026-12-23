@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Preserve the 1312 × 1199 fan's proportions and center the visible cards in the mask. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:insetLeft="23.4%"
+    android:insetRight="23.4%"
+    android:insetTop="25.1%"
+    android:insetBottom="26.3%">
+    <bitmap
+        android:src="@drawable/heyhabit_logo"
+        android:filter="true"
+        android:gravity="fill" />
+</inset>
